@@ -27,7 +27,6 @@ export type LegacyPage = {
 };
 
 const ROOT = path.join(process.cwd(), 'content/legacy');
-const OLD = /https?:\/\/(?:www\.)?inheritedblooddisorders\.world/g;
 
 /** Paths the new site already serves with a designed page of the same address. */
 const TAKEN = new Set(['/', '/news', '/programs', '/get-involved', '/resources']);
@@ -108,10 +107,32 @@ export function correctLegacyMarkdown(path: string, md: string) {
   return s;
 }
 
+/**
+ * Some old table cells contain a literal "|" (e.g. "Mr. Ekawat Suwantaroj | Hemophilia Club of
+ * Thailand"). Markdown reads it as a new column and drops the extra columns, losing the words, so
+ * a row wider than its header has its extra cells joined back into the last one.
+ */
+function mendTables(md: string) {
+  const split = (l: string) => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|');
+  let width = 0;
+  return md
+    .split('\n')
+    .map((l) => {
+      if (!l.trim().startsWith('|')) { width = 0; return l; }
+      const c = split(l);
+      if (!width) { width = c.length; return l; }
+      if (c.length <= width) return l;
+      const merged = [...c.slice(0, width - 1), c.slice(width - 1).join('\\|')];
+      return `| ${merged.map((x) => x.trim()).join(' | ')} |`;
+    })
+    .join('\n');
+}
+
 export function cleanLegacyMarkdown(md: string) {
-  let s = md;
+  let s = mendTables(md);
   // Old absolute links and media become site-relative (media is served from /wp-content/uploads).
-  s = s.replace(OLD, '');
+  // Only in link and image addresses: a URL written out in the text stays as written.
+  s = s.replace(/\]\(\s*<?https?:\/\/(?:www\.)?inheritedblooddisorders\.world/g, '](');
   // YouTube-feed widget cards: [![summary](placeholder)...counters...](watch?v=ID) → an embedded player.
   s = s.replace(
     /\[!\[([^\]]*)\]\([^)]*placeholder\.png\)[\s\S]*?\]\(https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})\)/g,
@@ -247,6 +268,8 @@ export function renderLegacy(p: LegacyPage) {
   // The page's own H1/H2 title is shown in the header, not repeated in the body.
   md = md.replace(/^#{1,2} [^\n]*\n+/, (h) => (h.replace(/^#+\s*/, '').trim() === (p.h1 || p.title).trim() ? '' : h));
   const html = (marked.parse(md, { async: false }) as string)
+    // Written-out GANSID URLs that the renderer turned into links stay on this site.
+    .replace(/href="https?:\/\/(?:www\.)?inheritedblooddisorders\.world/g, 'href="')
     .replace(/<a href="(https?:[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"')
     .replace(/<img /g, '<img loading="lazy" ');
   // One button per form on the page (the Congress opportunities page holds two forms);

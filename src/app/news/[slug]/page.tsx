@@ -18,7 +18,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const a = newsBySlug(slug);
   if (!a) notFound();
-  const { html, lead, minutes } = loadArticle(slug);
+  const { html, lead, minutes } = loadArticle(slug, a.source);
   const cat = newsCategories.find((c) => c.id === a.category)!;
   const more = news.filter((n) => n.category === a.category && n.slug !== a.slug).slice(0, 3);
   const isStory = a.category === 'stories';

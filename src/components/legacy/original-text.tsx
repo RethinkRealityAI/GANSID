@@ -9,7 +9,7 @@ import { originalsFor } from '@/content/replaced';
 export function OriginalText({ route, tone = 'light' }: { route: string; tone?: 'light' | 'dark' }) {
   const pages = originalsFor(route)
     .map((p) => legacyPageByPath(p))
-    .filter((p): p is NonNullable<typeof p> => Boolean(p && wordCount(p.markdown || '') >= 8));
+    .filter((p): p is NonNullable<typeof p> => Boolean(p && wordCount(p.markdown || '') >= 3));
   if (!pages.length) return null;
   return (
     <section
@@ -40,5 +40,8 @@ export function OriginalText({ route, tone = 'light' }: { route: string; tone?: 
 
 /** Words of real text: placeholder pages ("Coming Soon") and image-only tiles are left out. */
 function wordCount(md: string) {
-  return md.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').replace(/\]\([^)]*\)/g, ' ').replace(/^#+ .*$/gm, ' ').split(/\s+/).filter((w) => /[a-z]/i.test(w)).length;
+  // The page's own title heading does not count; every other heading does.
+  const body = md.replace(/^#{1,2} [^\n]*\n+/, '');
+  if (/^\s*coming soon\.?\s*$/i.test(body)) return 0;
+  return body.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').replace(/\]\([^)]*\)/g, ' ').split(/\s+/).filter((w) => /[a-z]/i.test(w)).length;
 }
