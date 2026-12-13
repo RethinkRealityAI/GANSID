@@ -1,0 +1,358 @@
+[
+ {
+  "label": "Home",
+  "href": "https://inheritedblooddisorders.world/"
+ },
+ {
+  "label": "About Us",
+  "href": "#",
+  "children": [
+   {
+    "label": "About the GANSID",
+    "href": "https://inheritedblooddisorders.world/about-the-gansid"
+   },
+   {
+    "label": "Vision, Mission, and Objectives",
+    "href": "https://inheritedblooddisorders.world/vision-mission-and-objectives"
+   },
+   {
+    "label": "Board of Directors",
+    "href": "https://inheritedblooddisorders.world/board-of-directors"
+   },
+   {
+    "label": "The Team",
+    "href": "https://inheritedblooddisorders.world/the-team"
+   },
+   {
+    "label": "Membership",
+    "href": "https://inheritedblooddisorders.world/gansid-members"
+   },
+   {
+    "label": "Our Partners",
+    "href": "https://inheritedblooddisorders.world/about-us/our-partners"
+   },
+   {
+    "label": "Regional Networks",
+    "href": "https://inheritedblooddisorders.world/regional-networks",
+    "children": [
+     {
+      "label": "Regions of the GANSID",
+      "href": "https://inheritedblooddisorders.world/regions-of-the-gansid"
+     },
+     {
+      "label": "Africa Region (AFR)",
+      "href": "https://inheritedblooddisorders.world/africa-region-afr"
+     },
+     {
+      "label": "Southeast Asia Region (SEAR)",
+      "href": "https://inheritedblooddisorders.world/southeast-asia-region-sear"
+     }
+    ]
+   },
+   {
+    "label": "Inherited Blood Disorders",
+    "href": "#",
+    "children": [
+     {
+      "label": "Sickle Cell Disease",
+      "href": "https://inheritedblooddisorders.world/sickle-cell-disease"
+     },
+     {
+      "label": "Thalassemia Disorder",
+      "href": "https://inheritedblooddisorders.world/thalassemia"
+     },
+     {
+      "label": "Pyruvate Kinase Deficiency (PKD)",
+      "href": "https://inheritedblooddisorders.world/pyruvate-kinase-deficiency-pkd"
+     },
+     {
+      "label": "Hemophilia",
+      "href": "https://inheritedblooddisorders.world/hemophilia"
+     },
+     {
+      "label": "Aplastic Anemia",
+      "href": "https://inheritedblooddisorders.world/aplastic-anemia"
+     },
+     {
+      "label": "Fanconi Anemia",
+      "href": "https://inheritedblooddisorders.world/fanconi-anemia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Programs",
+  "href": "#",
+  "children": [
+   {
+    "label": "Advocacy",
+    "href": "https://inheritedblooddisorders.world/advocacy",
+    "children": [
+     {
+      "label": "Advocacy with WHO",
+      "href": "https://inheritedblooddisorders.world/advocacy-with-who"
+     },
+     {
+      "label": "Advocacy on Inherited Blood Disorders Day",
+      "href": "https://inheritedblooddisorders.world/advocacy-on-inherited-blood-disorders-day"
+     },
+     {
+      "label": "Other Advocacy Initiatives",
+      "href": "https://inheritedblooddisorders.world/other-advocacy-initiatives"
+     }
+    ]
+   },
+   {
+    "label": "Capacity Building",
+    "href": "https://inheritedblooddisorders.world/capacity-building",
+    "children": [
+     {
+      "label": "Health Care Providers",
+      "href": "#",
+      "children": [
+       {
+        "label": "Mentorship Program",
+        "href": "https://inheritedblooddisorders.world/mentorship-program",
+        "children": [
+         {
+          "label": "A Call for Mentors",
+          "href": "https://inheritedblooddisorders.world/a-call-for-mentors"
+         },
+         {
+          "label": "Mentee Opportunities",
+          "href": "https://inheritedblooddisorders.world/mentee-opportunities"
+         }
+        ]
+       },
+       {
+        "label": "Clinician Online Forum",
+        "href": "#",
+        "children": [
+         {
+          "label": "Regional Clinician Forum",
+          "href": "https://inheritedblooddisorders.world/clinician-regional-forum"
+         },
+         {
+          "label": "Global Clinician Forum",
+          "href": "https://inheritedblooddisorders.world/clinician-global-forum"
+         }
+        ]
+       },
+       {
+        "label": "My Clinician Story",
+        "href": "#",
+        "children": [
+         {
+          "label": "Submit Your Story",
+          "href": "https://inheritedblooddisorders.world/submit-your-story"
+         },
+         {
+          "label": "Featured Stories",
+          "href": "https://inheritedblooddisorders.world/featured-stories"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Patient Organizations",
+      "href": "https://inheritedblooddisorders.world/patient-organizations",
+      "children": [
+       {
+        "label": "Support Programs",
+        "href": "https://inheritedblooddisorders.world/support-programs"
+       },
+       {
+        "label": "Share Your Story",
+        "href": "https://inheritedblooddisorders.world/share-your-story"
+       },
+       {
+        "label": "Member-Led Projects",
+        "href": "https://inheritedblooddisorders.world/member-led-projects"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Education",
+    "href": "#",
+    "children": [
+     {
+      "label": "Healthcare Providers",
+      "href": "#",
+      "children": [
+       {
+        "label": "E-Training",
+        "href": "https://inheritedblooddisorders.world/clinician-e-training"
+       },
+       {
+        "label": "Case Management Sessions",
+        "href": "https://inheritedblooddisorders.world/case-management-sessions"
+       },
+       {
+        "label": "Journal Club Web Sessions",
+        "href": "https://inheritedblooddisorders.world/journal-club-web-series"
+       },
+       {
+        "label": "Congress Webcast",
+        "href": "https://inheritedblooddisorders.world/congress-clinician-webcast"
+       }
+      ]
+     },
+     {
+      "label": "Patient Organizations",
+      "href": "#",
+      "children": [
+       {
+        "label": "E-Learning",
+        "href": "#",
+        "children": [
+         {
+          "label": "E-Course",
+          "href": "https://inheritedblooddisorders.world/e-course"
+         },
+         {
+          "label": "E-Course Authors",
+          "href": "https://inheritedblooddisorders.world/e-course-authors"
+         }
+        ]
+       },
+       {
+        "label": "Web learning",
+        "href": "https://inheritedblooddisorders.world/web-learning"
+       },
+       {
+        "label": "Congress Webcast",
+        "href": "https://inheritedblooddisorders.world/congress-patients-webcast"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Clinical Trials and Research",
+    "href": "#",
+    "children": [
+     {
+      "label": "Current Clinical Trials",
+      "href": "https://inheritedblooddisorders.world/current-clinical-trials"
+     },
+     {
+      "label": "Clinical Trials Resources",
+      "href": "https://inheritedblooddisorders.world/clinical-trials-resources"
+     }
+    ]
+   },
+   {
+    "label": "Resources",
+    "href": "https://inheritedblooddisorders.world/resources"
+   }
+  ]
+ },
+ {
+  "label": "Congress",
+  "href": "https://inheritedblooddisorders.world/congress-2026"
+ },
+ {
+  "label": "Get involved",
+  "href": "#",
+  "children": [
+   {
+    "label": "Strategic Partners and Collaborators",
+    "href": "https://inheritedblooddisorders.world/strategic-partners-and-collaborators"
+   },
+   {
+    "label": "Donate Today",
+    "href": "https://inheritedblooddisorders.world/donate-today"
+   },
+   {
+    "label": "Join the Team",
+    "href": "#",
+    "children": [
+     {
+      "label": "Job Postings",
+      "href": "https://inheritedblooddisorders.world/job-postings"
+     }
+    ]
+   },
+   {
+    "label": "Apply for Membership",
+    "href": "https://inheritedblooddisorders.world/apply-for-membership"
+   },
+   {
+    "label": "Be an Affiliate",
+    "href": "https://inheritedblooddisorders.world/be-an-affiliate"
+   },
+   {
+    "label": "Become a Volunteer",
+    "href": "https://inheritedblooddisorders.world/become-a-volunteer"
+   },
+   {
+    "label": "Join the Global WhatsApp forum here",
+    "href": "https://inheritedblooddisorders.world/join-our-whatsapp"
+   },
+   {
+    "label": "Sign-up for GANSID’s Newsletter",
+    "href": "https://inheritedblooddisorders.world/sign-up-for-gansids-newsletter"
+   },
+   {
+    "label": "Read Our Blog",
+    "href": "https://inheritedblooddisorders.world/read-our-blog"
+   }
+  ]
+ },
+ {
+  "label": "Policies and Guidelines",
+  "href": "https://inheritedblooddisorders.world/policies-and-guidelines"
+ },
+ {
+  "label": "Events",
+  "href": "#",
+  "children": [
+   {
+    "label": "GANSID’s Events",
+    "href": "#",
+    "children": [
+     {
+      "label": "World Inherited Blood Disorders Day",
+      "href": "https://inheritedblooddisorders.world/world-inherited-blood-disorders-day"
+     },
+     {
+      "label": "World Sickle Cell Day",
+      "href": "https://inheritedblooddisorders.world/world-sickle-cell-day"
+     },
+     {
+      "label": "GANSID Roundtable at ASH",
+      "href": "https://inheritedblooddisorders.world/gansid-roundtable-at-ash"
+     },
+     {
+      "label": "GANSID Launches",
+      "href": "https://inheritedblooddisorders.world/gansid-launching"
+     },
+     {
+      "label": "Pre-Launch Meeting (Nigeria)",
+      "href": "https://inheritedblooddisorders.world/pre-launch-meeting-nigeria"
+     }
+    ]
+   },
+   {
+    "label": "Videos",
+    "href": "https://inheritedblooddisorders.world/the-videos"
+   },
+   {
+    "label": "Pictures",
+    "href": "https://inheritedblooddisorders.world/pictures"
+   },
+   {
+    "label": "Members’ Events",
+    "href": "https://inheritedblooddisorders.world/members-events"
+   }
+  ]
+ },
+ {
+  "label": "Contact Us",
+  "href": "https://inheritedblooddisorders.world/contact-us"
+ }
+]
