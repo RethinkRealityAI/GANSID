@@ -15,8 +15,13 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {
   const { slug } = await params;
-  const p = legacyPage(slug.join('/'));
-  return p ? { title: p.title, description: p.meta_description || undefined } : {};
+  const p = legacyPage(slug.map(decodeURIComponent).join('/'));
+  if (!p) return {};
+  // Old pages rarely had a meta description: fall back to the start of the page's own text.
+  const text = (p.markdown || '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[#*_>`|]/g, ' ').replace(/\s+/g, ' ').trim();
+  const description = p.meta_description || (text.length > 160 ? text.slice(0, 157).replace(/\s+\S*$/, '') + '…' : text) || undefined;
+  return { title: p.title, description, alternates: { canonical: `${p.path.replace(/\/$/, '')}/` } };
 }
 
 export default async function LegacyRoute({ params }: { params: Promise<{ slug: string[] }> }) {

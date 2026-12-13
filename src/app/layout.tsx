@@ -11,6 +11,7 @@ import { SmoothScroll } from '@/components/motion/smooth-scroll';
 import { RevealObserver } from '@/components/motion/reveal-observer';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://inheritedblooddisorders.world'),
   title: {
     default: 'GANSID · Global Action Network for Sickle Cell & Other Inherited Blood Disorders',
     template: '%s · GANSID',
