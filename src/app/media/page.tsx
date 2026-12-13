@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { VideoTheatre } from '@/components/media/video-theatre';
 import { SplitText } from '@/components/motion/split-text';
@@ -109,6 +110,7 @@ export default async function MediaPage() {
         primary={{ label: 'Get the newsletter', href: '/forms/newsletter' }}
         secondary={{ label: 'Subscribe on YouTube', href: youtubeChannel }}
       />
+      <OriginalText route="/media/" />
     </>
   );
 }

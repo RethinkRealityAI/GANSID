@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { AlbumCard, EventPill } from '@/components/media/album-card';
@@ -76,24 +77,8 @@ export default async function AlbumPage({ params }: { params: Promise<{ slug: st
             <div className="glass-dark rounded-[2rem] p-8 text-white md:p-14">
               <p className="eyebrow text-coral">Moving over</p>
               <h2 className="heading-xl mt-3 max-w-2xl">These photos are being moved to the new site</h2>
-              <p className="mt-3 max-w-xl text-white/70">Until they arrive, the full album is on GANSID’s current website.</p>
-              {album.legacyUrl && (
-                <div className="mt-8">
-                  <Button href={album.legacyUrl} variant="light">
-                    View on the current site
-                  </Button>
-                </div>
-              )}
+              <p className="mt-3 max-w-xl text-white/70">The full album is being copied from the earlier website.</p>
             </div>
-          )}
-          {n > 0 && album.legacyUrl && (
-            <p className="mt-5 text-sm text-white/55">
-              More photos from this event are still on{' '}
-              <a href={album.legacyUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-white/80 underline decoration-white/30 underline-offset-4 hover:text-white">
-                GANSID’s current site
-              </a>{' '}
-              while they move over.
-            </p>
           )}
         </div>
       </section>
@@ -119,6 +104,7 @@ export default async function AlbumPage({ params }: { params: Promise<{ slug: st
           </div>
         </section>
       )}
+      <OriginalText route={`/media/albums/${slug}/`} />
     </>
   );
 }

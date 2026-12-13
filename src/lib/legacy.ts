@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 import { buttonClass } from '@/components/ui/button';
+import { replacedPages } from '@/content/replaced';
 
 /**
  * Server-only: the old WordPress site's pages, word for word, from the content
@@ -34,13 +35,25 @@ const TAKEN = new Set(['/', '/news', '/programs', '/get-involved', '/resources']
 /** Theme demo profiles (Lorem ipsum) and a test page: never part of GANSID's content. */
 const NOT_CONTENT = (p: LegacyPage) => p.kind === 'member-org' || p.path === '/2100-2';
 
+/** Old pages a redesigned page now carries: their address redirects there (see content/replaced.ts). */
+const REPLACED = new Map(replacedPages.map((r) => [r.from, r.to]));
+
+let all: LegacyPage[] | null = null;
+function allPages() {
+  if (!all) all = (JSON.parse(fs.readFileSync(path.join(ROOT, 'content.json'), 'utf8')) as LegacyPage[]).filter((p) => !NOT_CONTENT(p));
+  return all;
+}
+
 let cache: LegacyPage[] | null = null;
+/** Old pages published at their own address. */
 export function legacyPages(): LegacyPage[] {
-  if (!cache) {
-    const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'content.json'), 'utf8')) as LegacyPage[];
-    cache = all.filter((p) => !NOT_CONTENT(p) && !TAKEN.has(p.path));
-  }
+  if (!cache) cache = allPages().filter((p) => !TAKEN.has(p.path) && !REPLACED.has(p.path));
   return cache;
+}
+
+/** Any old page by its old path, including ones a redesigned page now shows. */
+export function legacyPageByPath(p: string) {
+  return allPages().find((x) => x.path === p);
 }
 
 export function legacyPage(p: string) {
@@ -245,8 +258,10 @@ export function renderLegacy(p: LegacyPage) {
       const f = forms[n++];
       return f ? `<p class="legacy-form-cta"><a href="${f.href}" class="${buttonClass('primary')} no-underline">${f.label}</a></p>` : '';
     })
-    .replace(/href="(\/[^"#?]*?)\/?(["#?])/g, (m, path, end) =>
-    LINK_FIXES[path] ? `href="${LINK_FIXES[path]}${end === '"' ? '"' : end}` : m);
+    .replace(/href="(\/[^"#?]*?)\/?(["#?])/g, (m, path, end) => {
+      const to = LINK_FIXES[path] ?? REPLACED.get(path);
+      return to ? `href="${to}${end === '"' ? '"' : end}` : m;
+    });
 }
 
 /** Breadcrumb from the old menu position ("About Us › Regional Networks › …"). */

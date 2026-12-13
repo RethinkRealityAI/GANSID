@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { PeopleDeck } from '@/components/people/people-deck';
@@ -14,6 +15,7 @@ const regionCount = new Set(board.map((b) => b.group)).size;
 
 export default function BoardPage() {
   return (
+    <>
     <section aria-labelledby="board-h" className="relative isolate overflow-hidden bg-navy-deep pt-[calc(var(--header-h)+3rem)] pb-24 text-white md:pb-32">
       <DarkBackdrop />
       <div className="container-x">
@@ -50,5 +52,7 @@ export default function BoardPage() {
         </div>
       </div>
     </section>
+    <OriginalText route="/about/board/" tone="dark" />
+    </>
   );
 }

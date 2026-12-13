@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from "next";
 import { PageHero, SectionHead } from "@/components/page/page-hero";
 import { ScrollWords, SplitText } from "@/components/motion/split-text";
@@ -308,6 +309,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <OriginalText route="/about/" />
     </>
   );
 }

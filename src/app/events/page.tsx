@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { YearRing } from '@/components/events/year-ring';
@@ -145,6 +146,7 @@ export default function EventsPage() {
         primary={{ label: 'Get the newsletter', href: '/forms/newsletter' }}
         secondary={{ label: 'Follow on Instagram', href: 'https://www.instagram.com/iblooddisorders/' }}
       />
+      <OriginalText route="/events/" />
     </>
   );
 }

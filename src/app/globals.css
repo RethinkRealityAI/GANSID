@@ -656,3 +656,4 @@ html.dialog-open {
 .legacy-body th, .legacy-body td { border-bottom: 1px solid rgb(0 0 0 / 0.08); padding: 0.5em 0.6em; text-align: left; vertical-align: top; }
 .legacy-body .legacy-form-cta { margin: 2rem 0; }
 .legacy-body .legacy-form-cta a { color: #fff; }
+.original-text { scroll-margin-top: calc(var(--header-h) + 1.5rem); }

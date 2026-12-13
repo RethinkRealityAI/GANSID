@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { PeopleDeck } from '@/components/people/people-deck';
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 export default function TeamPage() {
   const [lead, ...rest] = team;
   return (
+    <>
     <section aria-labelledby="team-h" className="relative isolate overflow-hidden bg-mist pt-[calc(var(--header-h)+3rem)] pb-24 md:pb-32">
       <Wash />
       <div className="container-x">
@@ -53,5 +55,7 @@ export default function TeamPage() {
         </div>
       </div>
     </section>
+    <OriginalText route="/about/team/" tone="light" />
+    </>
   );
 }

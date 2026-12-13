@@ -418,7 +418,7 @@ export const pillars: Pillar[] = [
         ],
         links: [
           { label: 'Start the course', href: 'https://org-lms.netlify.app/gansid/patient-organizations', primary: true },
-          { label: 'Meet the authors', href: `${OLD}/e-course-authors/` },
+          { label: 'Meet the authors', href: '/programs/education/#original-e-course-authors' },
         ],
       },
       {
@@ -493,7 +493,7 @@ export const pillars: Pillar[] = [
             items: [{ label: 'Video: It Takes a Community, a thank-you to Ontario’s clinical trials sector', href: 'https://www.youtube.com/watch?v=yVBeynAk7m4' }],
           },
         ],
-        links: [{ label: 'All trial resources', href: `${OLD}/clinical-trials-resources` }],
+        links: [{ label: 'All trial resources', href: '/programs/clinical-trials/#original-clinical-trials-resources' }],
       },
       {
         id: 'current-trials',
@@ -501,7 +501,7 @@ export const pillars: Pillar[] = [
         audience: 'all',
         summary: 'A viewer of active trials in inherited blood disorders, on GANSID’s current website.',
         blocks: [],
-        links: [{ label: 'Browse current trials', href: `${OLD}/current-clinical-trials`, primary: true }],
+        links: [{ label: 'Browse current trials', href: '/clinical-trials/', primary: true }],
       },
     ],
   },

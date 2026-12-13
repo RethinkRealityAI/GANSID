@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { AlbumCard } from '@/components/media/album-card';
@@ -245,6 +246,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
         primary={{ label: 'Apply for membership', href: '/forms/membership' }}
         secondary={{ label: 'See the GANSID year', href: '/events' }}
       />
+      <OriginalText route={`/events/${ev.slug}/`} />
     </>
   );
 }

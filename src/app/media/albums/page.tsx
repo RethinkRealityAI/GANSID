@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { AlbumBrowser } from '@/components/media/album-browser';
 import { SplitText } from '@/components/motion/split-text';
@@ -63,6 +64,7 @@ export default async function AlbumsPage() {
         primary={{ label: 'Contact the team', href: '/contact' }}
         secondary={{ label: 'Watch the videos', href: '/media' }}
       />
+      <OriginalText route="/media/albums/" />
     </>
   );
 }

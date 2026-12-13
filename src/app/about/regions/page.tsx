@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { RegionExplorer } from '@/components/regions/region-explorer';
@@ -121,6 +122,7 @@ export default function RegionsPage() {
         primary={{ label: 'About the role', href: '/get-involved#volunteer' }}
         secondary={{ label: 'Meet the Board', href: '/about/board' }}
       />
+      <OriginalText route="/about/regions/" />
     </>
   );
 }

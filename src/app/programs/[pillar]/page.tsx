@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SplitText } from '@/components/motion/split-text';
@@ -150,6 +151,7 @@ export default async function PillarPage({ params }: { params: Promise<{ pillar:
         primary={{ label: 'Ways to get involved', href: '/get-involved' }}
         secondary={{ label: 'Contact the team', href: '/contact' }}
       />
+      <OriginalText route={`/programs/${pillar}/`} />
     </>
   );
 }

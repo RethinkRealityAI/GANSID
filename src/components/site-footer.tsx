@@ -58,7 +58,7 @@ export function SiteFooter() {
             ))}
           </ul>
           <p>
-            © {year} GANSID · <Link href="/resources#policies" className="hover:text-white">Policies</Link>
+            © {year} GANSID · <Link href="/resources#policies" className="hover:text-white">Policies</Link> · <Link href="/site-map/" className="hover:text-white">Site map</Link>
           </p>
         </div>
       </div>

@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { NewsCard } from '@/components/news/news-browser';
-import { ArrowUpRight } from '@/components/ui/icons';
 import { articles, newsBySlug, newsCategories, news } from '@/content/news';
 import { loadArticle } from '@/lib/news-content';
 
@@ -62,12 +61,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 </figure>
               )}
               <div className="rounded-3xl bg-mist p-5 text-sm">
-                {a.source && (
-                  <a href={a.source} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-3 font-semibold text-ink hover:text-red">
-                    Original post on the current site <ArrowUpRight className="size-4 shrink-0" />
-                  </a>
-                )}
-                <a href="/news" className="mt-3 block font-semibold text-ink-soft hover:text-ink">
+                <a href="/news" className="block font-semibold text-ink-soft hover:text-ink">
                   ← All news
                 </a>
               </div>

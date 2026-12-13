@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { NewsBrowser } from '@/components/news/news-browser';
@@ -63,6 +64,7 @@ export default function NewsPage() {
         primary={{ label: 'Sign up', href: '/forms/newsletter' }}
         secondary={{ label: 'Share a story', href: '/programs/capacity-building#clinician-story' }}
       />
+      <OriginalText route="/news/" />
     </>
   );
 }

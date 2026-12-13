@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { ScrollWords } from '@/components/motion/split-text';
 import { DonateCard } from '@/components/donate/donate-card';
@@ -169,6 +170,7 @@ export default function DonatePage() {
           ))}
         </div>
       </section>
+      <OriginalText route="/donate/" />
     </>
   );
 }

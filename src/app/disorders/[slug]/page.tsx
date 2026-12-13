@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -240,6 +241,7 @@ export default async function DisorderPage({
           </ul>
         </div>
       </section>
+      <OriginalText route={`/disorders/${slug}/`} />
     </>
   );
 }

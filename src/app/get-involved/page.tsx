@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/page/page-hero';
 import { Button } from '@/components/ui/button';
@@ -257,6 +258,7 @@ export default function GetInvolvedPage() {
         primary={{ label: 'Donate today', href: '/donate' }}
         secondary={{ label: 'Contact us', href: '/contact' }}
       />
+      <OriginalText route="/get-involved/" />
     </>
   );
 }

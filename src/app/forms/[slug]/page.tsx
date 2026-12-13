@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ApplicationForm } from '@/components/forms/application-form';
@@ -126,6 +127,7 @@ export default async function FormPage({ params }: { params: Promise<{ slug: str
           )}
         </div>
       </section>
+      <OriginalText route={`/forms/${page.slug}/`} />
     </>
   );
 }

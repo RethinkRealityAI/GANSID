@@ -1,7 +1,8 @@
-// After `next build`: write out/sitemap.xml (every built page) and out/robots.txt.
+// After `next build`: write out/sitemap.xml (every built page), out/robots.txt and
+// out/_redirects (old WordPress addresses whose content now lives on a redesigned page).
 // Deploy previews (Netlify CONTEXT other than production) get a robots.txt that
 // blocks crawlers, so preview URLs never compete with the real site in search.
-import { readdirSync, statSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 const OUT = 'out';
@@ -37,3 +38,11 @@ writeFileSync(
   production ? `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n',
 );
 console.log(`sitemap.xml: ${pages.length} pages; robots.txt: ${production ? 'production' : 'blocks crawlers'}`);
+
+// Old addresses → redesigned pages (content/legacy/redirects.json, from src/content/replaced.ts).
+const redirects = JSON.parse(readFileSync('content/legacy/redirects.json', 'utf8'));
+writeFileSync(
+  join(OUT, '_redirects'),
+  ['# Old WordPress addresses whose content now lives on a redesigned page.', ...redirects.map((r) => `${encodeURI(r.from)}  ${r.to}  301`)].join('\n') + '\n',
+);
+console.log(`_redirects: ${redirects.length} old addresses`);

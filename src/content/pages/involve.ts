@@ -14,7 +14,7 @@ export const forms = {
   mentor: '/forms/mentor',
   mentee: '/forms/mentee',
   story: '/forms/organization-story',
-  whatsappRules: `${OLD}/whatsapp-forum-guidelines`,
+  whatsappRules: '/get-involved/#original-whatsapp-forum-guidelines',
   whatsappGlobal: 'https://chat.whatsapp.com/CZrSySsvOQlCMDxG1VIvU6',
   whatsappAfrica: 'https://chat.whatsapp.com/Cq9gpOHutA39B2R8LTmCmw',
 };

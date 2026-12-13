@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { CountUp, ScrollWords } from '@/components/motion/split-text';
 import { Button } from '@/components/ui/button';
@@ -236,6 +237,13 @@ export default function CongressPage() {
               <div className="mt-5">
                 <Chips items={committees.local} />
               </div>
+              <p className="mt-10 text-ink-soft">
+                Speakers, programmes, co-chairs’ messages, e-books and every past Congress:{' '}
+                <a href="/site-map/#congress" className="font-semibold text-ink underline underline-offset-4 hover:text-red">
+                  the Congress archive
+                </a>
+                .
+              </p>
             </GlassCard>
             <GlassCard tone="red" second="coral">
               <h3 className="heading-lg">Thank you to our sponsors</h3>
@@ -295,6 +303,7 @@ export default function CongressPage() {
         primary={{ label: 'Get Congress news', href: '/forms/newsletter' }}
         secondary={{ label: 'Host a future Congress', href: '/gansid-annual-congress-host-bid-form' }}
       />
+      <OriginalText route="/congress/" />
     </>
   );
 }

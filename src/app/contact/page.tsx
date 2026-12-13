@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { ContactRouter } from '@/components/contact/contact-router';
@@ -101,6 +102,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      <OriginalText route="/contact/" />
     </>
   );
 }

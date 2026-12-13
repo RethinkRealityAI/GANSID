@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { SplitText } from '@/components/motion/split-text';
 import { CtaBand, DarkBackdrop, HubHead, Wash } from '@/components/page/blocks';
@@ -179,6 +180,7 @@ export default async function ResourcesPage() {
         primary={{ label: 'Contact the team', href: '/contact' }}
         secondary={{ label: 'Become a member', href: '/get-involved#join' }}
       />
+      <OriginalText route="/resources/" />
     </>
   );
 }

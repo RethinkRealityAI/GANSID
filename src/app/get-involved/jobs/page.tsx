@@ -1,3 +1,4 @@
+import { OriginalText } from '@/components/legacy/original-text';
 import type { Metadata } from 'next';
 import { JobBoard } from '@/components/involve/job-board';
 import { SplitText } from '@/components/motion/split-text';
@@ -68,6 +69,7 @@ export default async function JobsPage() {
         primary={{ label: 'Volunteer interest form', href: forms.volunteer }}
         secondary={{ label: 'Get updates by email', href: forms.newsletter }}
       />
+      <OriginalText route="/get-involved/jobs/" />
     </>
   );
 }
