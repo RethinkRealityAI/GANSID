@@ -56,4 +56,10 @@ On Dapo's computer at `Documents\GANSID-Website-Scrape\`:
 
 ## In the repo
 
-This folder is the old WordPress site's content, committed word for word (13 Dec 2026) so it is kept in version control until it moves into the CMS database. Do not edit these files to change the live site: they are the source of truth for what the old site said. Photos, PDFs and videos are added under `content/legacy/media/` from the scrape on Dapo's computer.
+This folder is the old WordPress site's content, committed word for word (13 Dec 2026) so it is kept in version control until it moves into the CMS database. Do not edit these files to change the live site: they are the source of truth for what the old site said. Photos and PDFs go under `public/wp-content/uploads/YYYY/MM/` at the same paths as on the old site, so every old reference keeps working once the domain is stripped; `media-needed.txt` lists the files the built site uses. Large videos go to YouTube, not the repo.
+
+How the site uses this folder:
+- `src/lib/legacy.ts` publishes every old page at its old address (route `src/app/[...slug]`), cleaning only widget debris and replacing raw form text with an "Open the form" button. Known old-site errors are corrected there (`CORRECTIONS`), never in these files.
+- `src/content/replaced.ts` lists old pages a redesigned page now carries. Those addresses redirect (written to `out/_redirects` at build) and the redesigned page shows their full text under "Full text from the original site".
+- News posts carried over read their text from `content.json` (`src/lib/news-content.ts`).
+- `/site-map` lists the old menu and every other old page, so nothing is unreachable.
