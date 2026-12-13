@@ -1,6 +1,6 @@
 The Global Action Network for Sickle Cell & Other Inherited Blood Disorders (GANSID) invites the world to join in observing World Inherited Blood Disorders Day (WIBDs Day), held every year on October 18.
 
-![uniting for equitable access to](https://inheritedblooddisorders.world/wp-content/uploads/2025/12/uniting-for-equitable-access-to-300x169.png)
+![uniting for equitable access to](/wp-content/uploads/2025/12/uniting-for-equitable-access-to-300x169.png)
 
 Uniting for Equitable Access to Care and Treatment
 
@@ -8,7 +8,7 @@ The day highlights the immense challenges faced by millions worldwide living wit
 
 At the center of the 2025 observance is the revival of the #TieRedFlexArm campaign – a unifying global symbol of solidarity. By tying a red cloth or ribbon around the arm, flexing, and  sharing photos or videos with the hashtag, participants demonstrate strength, hope, and commitment to raising awareness of inherited blood disorders.
 
-![wibds tie red flex arm](https://inheritedblooddisorders.world/wp-content/uploads/2025/12/wibds-tie-red-flex-arm-240x300.png)
+![wibds tie red flex arm](/wp-content/uploads/2025/12/wibds-tie-red-flex-arm-240x300.png)
 
 Tie Red Flex Arm
 
@@ -20,12 +20,12 @@ On October 18, the global community is urged to take part in this simple yet pow
 
 ####
 
-![october 18 is world inherited b](https://inheritedblooddisorders.world/wp-content/uploads/2025/12/october-18-is-world-inherited-b-240x300.png)
+![october 18 is world inherited b](/wp-content/uploads/2025/12/october-18-is-world-inherited-b-240x300.png)
 
 October 18 is World Inherited Blood Disorders Day. Join us to celebrate.
 
 For more details and access to the social media toolkit, visit:  
-<https://inheritedblooddisorders.world/world-inherited-blood-disorders-day>
+</world-inherited-blood-disorders-day>
 
 **Join the movement. Tie. Flex. Share.**  
 Use Hashtags: #TieRedFlexArm #WIBDs2025 #GANSID2025 and tag @iblooddisorders

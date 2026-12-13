@@ -6,7 +6,7 @@ import { LogoMark } from '@/components/ui/logo-mark';
 import { DarkBackdrop, HubHead, HubIconGlyph, TONE, Wash, type ToneName } from '@/components/page/blocks';
 import { contact } from '@/content/site';
 
-const PAY_URL = 'https://inheritedblooddisorders.world/donate-today';
+const PAY_URL = '/donate-today';
 
 export const metadata: Metadata = {
   title: 'Donate',

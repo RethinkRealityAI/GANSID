@@ -1,4 +1,4 @@
-![Luth group 230125](https://inheritedblooddisorders.world/wp-content/uploads/2025/02/Luth-group-230125-300x226.jpg)
+![Luth group 230125](/wp-content/uploads/2025/02/Luth-group-230125-300x226.jpg)
 
 The Global Action Network for Sickle Cell & Other Inherited Blood Disorders (GANSID) unites patient organizations, healthcare providers, researchers, and partners to improve outcomes for individuals with inherited blood disorders. Focused on developing global registries, enhancing access to therapies, and promoting equity in care, GANSID empowers patient advocates and clinicians, strengthening capacity in low-medium resource countries. Through global collaboration, it is bridging gaps in healthcare and advancing research for millions worldwide.
 

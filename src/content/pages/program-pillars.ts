@@ -12,7 +12,7 @@
  */
 import type { Audience, PillarId } from './programs';
 
-const OLD = 'https://inheritedblooddisorders.world';
+const OLD = '';
 
 export type Block =
   | { type: 'text'; body: string[] }
@@ -418,7 +418,7 @@ export const pillars: Pillar[] = [
         ],
         links: [
           { label: 'Start the course', href: 'https://org-lms.netlify.app/gansid/patient-organizations', primary: true },
-          { label: 'Meet the authors', href: `${OLD}/e-course-author` },
+          { label: 'Meet the authors', href: `${OLD}/e-course-authors/` },
         ],
       },
       {

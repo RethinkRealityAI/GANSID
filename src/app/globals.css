@@ -644,3 +644,13 @@ dialog.lightbox::backdrop {
 html.dialog-open {
   overflow: hidden;
 }
+
+/* Archived pages from the old site (src/app/[...slug]) */
+.legacy-body figure.legacy-video,
+.legacy-body figure.legacy-embed { margin-top: 1.6em; }
+.legacy-video-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 1rem; background: rgb(0 0 0 / 0.06); }
+.legacy-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.legacy-embed iframe { width: 100%; min-height: 70vh; border: 0; border-radius: 1rem; background: white; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08); }
+.legacy-body figcaption { margin-top: 0.6em; font-size: 0.9rem; color: var(--color-ink-soft); }
+.legacy-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.legacy-body th, .legacy-body td { border-bottom: 1px solid rgb(0 0 0 / 0.08); padding: 0.5em 0.6em; text-align: left; vertical-align: top; }

@@ -293,7 +293,7 @@ export default function CongressPage() {
         title="Be part of the next Congress"
         body="Watch the webcasts from past Congresses, sign up to hear about the next one first, or put your city forward to host a future GANSID Congress."
         primary={{ label: 'Get Congress news', href: '/forms/newsletter' }}
-        secondary={{ label: 'Host a future Congress', href: 'https://inheritedblooddisorders.world/gansid-annual-congress-host-bid-form' }}
+        secondary={{ label: 'Host a future Congress', href: '/gansid-annual-congress-host-bid-form' }}
       />
     </>
   );

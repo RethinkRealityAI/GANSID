@@ -71,7 +71,7 @@ export const objectiveLabels = [
 ];
 
 /** Founder photos live on the current WordPress site until the media library moves. */
-const WP = "https://inheritedblooddisorders.world/wp-content/uploads";
+const WP = "/wp-content/uploads";
 export const founderPeople = [
   {
     name: "Mrs. Lanre Tunji-Ajayi, M.S.M.",

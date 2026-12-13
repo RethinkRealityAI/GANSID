@@ -1,4 +1,4 @@
-![Dr. Sophia](https://inheritedblooddisorders.world/wp-content/uploads/2025/01/Dr.-Sophia-300x300.jpg)
+![Dr. Sophia](/wp-content/uploads/2025/01/Dr.-Sophia-300x300.jpg)
 
 **GANSID: What is your specialty, and why did you choose that specialty?**  
 **Dr. Delicou:** I first wanted to specialize in pediatric oncology, but hematology caught my attention throughout training. Hemoglobinopathies, which combine pathology, cardiology, endocrinology, and more, attracted my attention. This field of Hematology covers a wide range of medicine. Also, I build long-term relationships with patients, and I can see the difference in their lives over time.

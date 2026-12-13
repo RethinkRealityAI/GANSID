@@ -7,7 +7,7 @@
  * are empty headings; only the items below actually exist. Video titles come
  * from the file names on the current site.
  */
-const OLD = 'https://inheritedblooddisorders.world';
+const OLD = '';
 const UP = `${OLD}/wp-content/uploads`;
 
 import type { Resource, ResourceGroup, ResourceType } from '@/lib/cms/types';

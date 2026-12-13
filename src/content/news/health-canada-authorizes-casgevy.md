@@ -1,4 +1,4 @@
-![Vertex logo](https://inheritedblooddisorders.world/wp-content/uploads/2024/09/Vertex-logo-300x158.jpg)
+![Vertex logo](/wp-content/uploads/2024/09/Vertex-logo-300x158.jpg)
 
 September 26, 2024: The GANSID and its members in Canada serving the sickle cell and thalassemia communities are pleased with the news of CASGEVY receiving marketing authorization for the treatment of these two disorders.  
 CASGEVY is Canada’s first CRISPR-based gene-editing therapy to receive Health Canada’s marketing authorization.  

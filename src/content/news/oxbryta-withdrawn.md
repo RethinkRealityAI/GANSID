@@ -1,4 +1,4 @@
-![Pfizer Logo global](https://inheritedblooddisorders.world/wp-content/uploads/2024/09/Pfizer-Logo-global-300x124.png)
+![Pfizer Logo global](/wp-content/uploads/2024/09/Pfizer-Logo-global-300x124.png)
 
 NEW YORK–(BUSINESS WIRE)– Pfizer Inc. (NYSE: PFE) announced today that it is voluntarily withdrawing all lots of OXBRYTA ® (voxelotor) for the treatment of sickle cell disease (SCD) at this time, in all markets where it is approved. Pfizer is also discontinuing all active voxelotor clinical trials and expanding access programs worldwide.
 

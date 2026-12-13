@@ -1,4 +1,4 @@
-![](https://inheritedblooddisorders.world/wp-content/uploads/2023/04/blog-1-head.png)
+![](/wp-content/uploads/2023/04/blog-1-head.png)
 
 Passion and advocacy for a cause often spring from personal experience, be it from a professional, patient, or caregiver angle. It is no different with sickle cell or any other inherited blood condition.
 
@@ -14,6 +14,6 @@ In the words of Dr. Adekunle D. Adekile, Editor-in-Chief of HEMOGLOBIN, Internat
 
 Similarly, Dr. Adlette Inati, Professor of Clinical Medicine, at Lebanese American University and Head, of the Division of Pediatric Hematology, at NINI Hospital, Lebanon commented that *“In a world where people with SCD and other inherited blood disorders continue to have poor outcomes due to fragmented and sub-optimal care, the need for a strong and unifying community network as GANSID to strengthen care infrastructure, improve training/education of HCPs, and expand HCP/patients access to resources is an URGENT PRIORITY”.*
 
-Patient organizations interested in accessing the many benefits of joining the Global Action Network for Sickle Cell & Other Inherited Blood Disorders must complete a membership form at:</forms/membership> while Health Care Provider Organizations and Industry Partners that align with our vision are welcome to join us as an affiliate using the link at:<https://inheritedblooddisorders.world/be-an-affiliate>
+Patient organizations interested in accessing the many benefits of joining the Global Action Network for Sickle Cell & Other Inherited Blood Disorders must complete a membership form at:</forms/membership> while Health Care Provider Organizations and Industry Partners that align with our vision are welcome to join us as an affiliate using the link at:</be-an-affiliate>
 
-Follow us on social media @iblooddisorders Visit us online at: [www.inheritedblooddisorders.world](http://www.inheritedblooddisorders.world/)
+Follow us on social media @iblooddisorders Visit us online at: [www.inheritedblooddisorders.world](/)

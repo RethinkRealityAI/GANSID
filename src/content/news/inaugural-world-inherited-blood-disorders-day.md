@@ -1,4 +1,4 @@
-![World Inherited Blood Disorders Day](https://inheritedblooddisorders.world/wp-content/uploads/2024/10/October-18-photo-300x300.jpg)
+![World Inherited Blood Disorders Day](/wp-content/uploads/2024/10/October-18-photo-300x300.jpg)
 
 DOVER, DE, UNITED STATES, October 18, 2024 /EINPresswire.com/ Today the Global Action Network for Sickle Cell & Other Inherited Blood Disorders (GANSID), its member organizations, and the extended inherited blood disorders community, celebrate the inaugural World Inherited Blood Disorders Day.
 
@@ -19,7 +19,7 @@ Furthermore, Anubha Taneja from the Thalassaemia Patients Advocacy Group (TPAG) 
 “I am proud to support the first World Inherited Blood Disorders Day on October 18th. It is important to raise awareness about rare inherited blood disorders here, in Canada, to ensure equal access to treatment for all Canadians no matter where they live” says Senator Jane Cordy.
 
 **Today, October 18, 2024, we encourage you to:**  
-Raise awareness utilizing GANSID’s downloadable [World Inherited Blood Disorders Day Toolkit.](https://inheritedblooddisorders.world/world-inherited-blood-disorders-day)  
+Raise awareness utilizing GANSID’s downloadable [World Inherited Blood Disorders Day Toolkit.](/world-inherited-blood-disorders-day)  
 Share your #TieRed picture and video tagging @iblooddisorders
 
 **Join Us in Making a Difference:**  

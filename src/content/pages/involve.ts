@@ -4,7 +4,7 @@
  * /strategic-partners-and-collaborators, /sign-up-for-gansids-newsletter
  * (captured 19 Nov 2026). Forms live at /forms/<slug> (src/content/forms.ts).
  */
-const OLD = 'https://inheritedblooddisorders.world';
+const OLD = '';
 
 export const forms = {
   membership: '/forms/membership',

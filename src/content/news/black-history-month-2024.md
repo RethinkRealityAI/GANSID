@@ -1,4 +1,4 @@
-![](https://inheritedblooddisorders.world/wp-content/uploads/2024/02/bhm-gansid-2024-B.png)
+![](/wp-content/uploads/2024/02/bhm-gansid-2024-B.png)
 
 As we observe Black History Month in the USA, Canada, UK and the Ireland, I take pride in acknowledging the remarkable contributions made by Black pioneers in the fight against inherited blood disorders. This month provides us with the opportunity to reflect on the significant impact Black individuals and communities have had in shaping our world, especially in advancing inherited blood disorders including sickle cell disease.
 

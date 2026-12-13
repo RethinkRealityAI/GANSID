@@ -1,4 +1,4 @@
-![](https://inheritedblooddisorders.world/wp-content/uploads/2023/11/crispr-5635795-640.jpg)
+![](/wp-content/uploads/2023/11/crispr-5635795-640.jpg)
 
 **Thornton, Canada, November 17, 2023**, Casgevy by the Boston-based pharmaceutical company, Vertex is the first medicine to be licensed that uses the innovative genome-editing tool CRISPR, for which its inventors (Emmanuelle Charpentier of the Max Planck Unit for the Science of Pathogens and Jennifer Doudna of the University of California, Berkeley) were awarded the Nobel Prize in Chemistry in 2020
 

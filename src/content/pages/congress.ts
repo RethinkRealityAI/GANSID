@@ -4,7 +4,7 @@
  * the 2023-2025 Congress pages, captured 19 Nov 2026. Copy is condensed but the
  * facts are the site's own.
  */
-const WP = 'https://inheritedblooddisorders.world/wp-content/uploads';
+const WP = '/wp-content/uploads';
 
 export const congressHero = {
   eyebrow: '4th GANSID Congress · 23–25 October 2026',

@@ -1,6 +1,6 @@
-![](https://inheritedblooddisorders.world/wp-content/uploads/2023/01/logo_FINAL.png)
+![](/wp-content/uploads/2023/01/logo_FINAL.png)
 
-[Download Press Release](https://inheritedblooddisorders.world/GANSID_Launch_Press_release_April%206.pdf)
+[Download Press Release](/GANSID_Launch_Press_release_April%206.pdf)
 
 **The Global Action Network of Sickle Cell & Other Inherited Blood Disorders (GANSID) Launches**
 
@@ -26,25 +26,25 @@ The GANSID will empower these grassroots organizations and embrace cross-disease
 
 ***The GANSID’s inaugural Board Members representing different regions of the world include:***
 
-1. [Dr. Adletti Inati](https://inheritedblooddisorders.world/adlette-inati-md-faap), Professor of Clinical Medicine at the Gilbert and Rose-Marie Chagoury School of Medicine, Lebanese American University, Lebanon
-2. [Dr. Donnell Ivy](https://inheritedblooddisorders.world/dr-edward-donnell-ivy-md-mph), Director of Community Programs with the Association of Black Cardiologists, Inc (ABC) and Vice Chief Medical Officer for the Sickle Cell Disease Association of America (SCDAA), USA
-3. [Mr. Ewakat Suwantaroj](https://inheritedblooddisorders.world/ekawat-suwantaroj), a Hemophilia patient/advocate, and Board member of, the World Hemophilia Federation, Thailand
-4. [Dr. Kibet Shikuku](https://inheritedblooddisorders.world/dr-kibet-peter-shikuku), Hematopathologist, the University of Nairobi and President, Kenya Hemophilia Association (KHA), Kenya
-5. [Dr. Marimilia Pita](https://inheritedblooddisorders.world/marimilia-pita-americas-latin-america), Pediatric Hematologist/ Oncologist, University of Campina, Brazil, and President/ Chief Executive Officer of the Lua Vermelha-a sickle cell disease patient association, Brazil
-6. [Dr. Sandra Newton](https://inheritedblooddisorders.world/sandra-newton-ph-d-c-psych), a Clinical and School Psychologist in Supervised Practice with a longstanding interest in advocacy for children, youth, and adults affected by sickle cell disease, Canada
-7. [Mr. Riyad Elbard](https://inheritedblooddisorders.world/riyad-elbard-americas-north-region), President, Thalassemia Foundation of Canada and Treasurer, Thalassemia International Federation, Canada
-8. [Vinita Srivastava](https://inheritedblooddisorders.world/vinita-srivastava-south-east-asian-region), Health Adviser, Ministry of Tribal Affairs, India.
+1. [Dr. Adletti Inati](/adlette-inati-md-faap), Professor of Clinical Medicine at the Gilbert and Rose-Marie Chagoury School of Medicine, Lebanese American University, Lebanon
+2. [Dr. Donnell Ivy](/dr-edward-donnell-ivy-md-mph), Director of Community Programs with the Association of Black Cardiologists, Inc (ABC) and Vice Chief Medical Officer for the Sickle Cell Disease Association of America (SCDAA), USA
+3. [Mr. Ewakat Suwantaroj](/ekawat-suwantaroj), a Hemophilia patient/advocate, and Board member of, the World Hemophilia Federation, Thailand
+4. [Dr. Kibet Shikuku](/dr-kibet-peter-shikuku), Hematopathologist, the University of Nairobi and President, Kenya Hemophilia Association (KHA), Kenya
+5. [Dr. Marimilia Pita](/marimilia-pita-americas-latin-america), Pediatric Hematologist/ Oncologist, University of Campina, Brazil, and President/ Chief Executive Officer of the Lua Vermelha-a sickle cell disease patient association, Brazil
+6. [Dr. Sandra Newton](/sandra-newton-ph-d-c-psych), a Clinical and School Psychologist in Supervised Practice with a longstanding interest in advocacy for children, youth, and adults affected by sickle cell disease, Canada
+7. [Mr. Riyad Elbard](/riyad-elbard-americas-north-region), President, Thalassemia Foundation of Canada and Treasurer, Thalassemia International Federation, Canada
+8. [Vinita Srivastava](/vinita-srivastava-south-east-asian-region), Health Adviser, Ministry of Tribal Affairs, India.
 
 **Ways to Join the GANSID Movement**
 
-1. Patient organizations, [click here](https://inheritedblooddisorders.world/apply-for-membership)
-2. Health Care Organizations, Professional & Academic Societies, & Industry Partners seeking Affiliation: [click here](https://inheritedblooddisorders.world/be-an-affiliate)
+1. Patient organizations, [click here](/apply-for-membership)
+2. Health Care Organizations, Professional & Academic Societies, & Industry Partners seeking Affiliation: [click here](/be-an-affiliate)
 3. Individuals with specialized skill sets seeking to volunteer, [click here](/forms/volunteer)
 
-**To learn more about GANSID, visit:** [www.inheritedblooddisorders.world](http://www.inheritedblooddisorders.world)
+**To learn more about GANSID, visit:** [www.inheritedblooddisorders.world]()
 
 Follow GANSID on [Twitter](https://twitter.com/IBloodDisorders), [Facebook](https://www.facebook.com/iblooddisorders/), and [Instagram](https://www.instagram.com/iblooddisorders/): **@Iblooddisorders**
 
 Follow GANSID on LinkedIn: [Click Here](https://www.linkedin.com/company/global-action-network-for-sickle-cell-other-inherited-blood-disorders/?viewAsMember=true)
 
-[Download Press Release](https://inheritedblooddisorders.world/GANSID_Launch_Press_release_April%206.pdf)
+[Download Press Release](/GANSID_Launch_Press_release_April%206.pdf)

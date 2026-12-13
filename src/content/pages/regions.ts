@@ -8,7 +8,7 @@
 import { regions as baseRegions } from '../about';
 import { board } from './people';
 
-const OLD = 'https://inheritedblooddisorders.world';
+const OLD = '';
 
 export type RegionLead = { name: string; title: string; photo: string; bio: string[]; more: string };
 export type RegionActivity = { date: string; place?: string; title: string; href?: string };

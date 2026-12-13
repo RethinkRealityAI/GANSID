@@ -8,7 +8,7 @@
  * the redirect map will handle it.
  */
 
-export const OLD_SITE = 'https://inheritedblooddisorders.world';
+export const OLD_SITE = '';
 export const LMS_URL = 'https://org-lms.netlify.app/gansid';
 
 export type NavGroup = {

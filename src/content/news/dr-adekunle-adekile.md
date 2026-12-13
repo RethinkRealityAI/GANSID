@@ -1,4 +1,4 @@
-![Adekunle Adekile](https://inheritedblooddisorders.world/wp-content/uploads/2024/05/Photo-Adekunle-Adekile-300x300.png)
+![Adekunle Adekile](/wp-content/uploads/2024/05/Photo-Adekunle-Adekile-300x300.png)
 
 **GANSID: What is your specialty and why did you choose that specialty?**
 

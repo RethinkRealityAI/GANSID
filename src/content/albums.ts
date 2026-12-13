@@ -9,7 +9,7 @@
  */
 import type { Album } from '@/lib/cms/types';
 
-const OLD = 'https://inheritedblooddisorders.world';
+const OLD = '';
 const p = (name: string, alt: string, set?: string) => ({ url: `/photos/${name}.webp`, alt, set, width: 1343, height: 896 });
 
 export const albums: Album[] = [

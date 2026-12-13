@@ -1,4 +1,4 @@
-![Dr. Titi Adeyemo](https://inheritedblooddisorders.world/wp-content/uploads/2024/02/dr-adeyemo.png)
+![Dr. Titi Adeyemo](/wp-content/uploads/2024/02/dr-adeyemo.png)
 
 Clinicians around the world play a vital role in supporting individuals living with hereditary blood disorders (HBDs). Their dedication, expertise, and compassion significantly impact the lives of patients and their families.
 

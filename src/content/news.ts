@@ -6,7 +6,7 @@
  * so `date` comes from a date stated in the post itself where there is one,
  * and from the post's last update otherwise (marked `approx`).
  */
-const OLD = 'https://inheritedblooddisorders.world';
+const OLD = '';
 
 export type NewsCategory = 'policy' | 'treatments' | 'stories' | 'network' | 'toolkits';
 
