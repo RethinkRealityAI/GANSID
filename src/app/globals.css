@@ -654,3 +654,5 @@ html.dialog-open {
 .legacy-body figcaption { margin-top: 0.6em; font-size: 0.9rem; color: var(--color-ink-soft); }
 .legacy-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .legacy-body th, .legacy-body td { border-bottom: 1px solid rgb(0 0 0 / 0.08); padding: 0.5em 0.6em; text-align: left; vertical-align: top; }
+.legacy-body .legacy-form-cta { margin: 2rem 0; }
+.legacy-body .legacy-form-cta a { color: #fff; }

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
+import { buttonClass } from '@/components/ui/button';
 
 /**
  * Server-only: the old WordPress site's pages, word for word, from the content
@@ -62,6 +63,11 @@ export const FORM_FOR_PATH: Record<string, string> = {
   '/clinician-regional-forum': '/forms/clinician-forum/',
   '/clinician-global-forum': '/forms/clinician-forum/',
   '/proposal-submission-form': '/forms/project-proposal/',
+  '/gansid-annual-congress-host-bid-form': '/forms/congress-host-bid/',
+  '/congress-2026/contact-us-2': '/forms/congress-contact/',
+  '/sponsors-form': '/forms/sponsors/',
+  '/abstracts-submission-form': '/forms/abstracts/',
+  '/global-gathering-registration-page': '/forms/global-gathering-2023/',
 };
 
 const yt = (id: string, title: string) =>
@@ -69,6 +75,25 @@ const yt = (id: string, title: string) =>
 
 const frame = (src: string, title: string) =>
   `\n\n<figure class="legacy-embed"><iframe src="${src}" title="${title.replace(/"/g, '&quot;')}" loading="lazy" allowfullscreen></iframe><figcaption><a href="${src}" target="_blank" rel="noopener noreferrer">Open ${title || 'this'} in a new tab</a></figcaption></figure>\n\n`;
+
+// Known errors on the old site, corrected here (and only here) so the archived
+// text in content/legacy stays an exact copy of what the old site showed.
+const CORRECTIONS: { path?: string; from: string; to: string }[] = [
+  // The old team page showed Nafanta's headshot above Megan Buckie Adediran's bio.
+  {
+    path: '/the-team',
+    from: '![Nafanta Headshot](https://inheritedblooddisorders.world/wp-content/uploads/2026/09/Nafanta-Headshot-247x300.jpeg)\n\n### Megan',
+    to: '![Megan Adediran](https://inheritedblooddisorders.world/wp-content/uploads/2023/08/bio-Megan-Adediran.png)\n\n### Megan',
+  },
+  // Typo in the old site's address (one "d" missing).
+  { from: 'inheritedbloodisorders.world', to: 'inheritedblooddisorders.world' },
+];
+
+export function correctLegacyMarkdown(path: string, md: string) {
+  let s = md;
+  for (const c of CORRECTIONS) if (!c.path || c.path === path) s = s.split(c.from).join(c.to);
+  return s;
+}
 
 export function cleanLegacyMarkdown(md: string) {
   let s = md;
@@ -104,6 +129,13 @@ export function cleanLegacyMarkdown(md: string) {
   return s.trim();
 }
 
+const MULTI_FORM: Record<string, { href: string; label: string }[]> = {
+  '/congress-2026/opportunities': [
+    { href: '/forms/knowledge-on-display/', label: 'Knowledge on Display form' },
+    { href: '/forms/peoples-choice-gallery/', label: 'People’s Choice Gallery form' },
+  ],
+};
+
 // Old-site links that pointed at a path WordPress redirected (or at the
 // wrong nesting). Each maps to the page that actually holds that content.
 const LINK_FIXES: Record<string, string> = {
@@ -120,14 +152,100 @@ const LINK_FIXES: Record<string, string> = {
   '/podcasts-and-videos-for-bleeding-disorder': '/resources/bleeding-disorders/podcasts-and-videos-for-bleeding-disorder/',
 };
 
+// ---- Old Gravity Forms --------------------------------------------------------
+// The scrape captured each form as loose text (field labels, every option, a
+// 250-country list, date pickers). The form itself is rebuilt under /forms; on
+// the archived page that widget text is replaced by one "Open the form" button.
+// Prose around and inside the form (intros, instructions, terms) is kept.
+
+const FORM_SLOT = 'LEGACYFORMSLOT';
+const WIDGET_WORDS = new Set([
+  'First', 'Last', 'Middle', 'Suffix', 'Prefix', 'Name', 'Email', 'Phone', 'Address', 'Street Address', 'Address Line 2',
+  'City', 'State / Province / Region', 'ZIP / Postal Code', 'Country', 'Enter Email', 'Confirm Email', 'Column 1',
+  'Column 2', 'Column 3', 'Add Remove', 'CAPTCHA', 'Total', 'Price', 'Quantity', 'Credit Card', 'Yes', 'No',
+  'This field is hidden when viewing the form', 'Drop files here or Select Files', 'MasterCard', 'Visa',
+  'Card Number', 'Expiration Date', 'Security Code', 'Cardholder Name',
+]);
+const WIDGET_START = /^(AfghanistanAlbania|Dr\.MissMr|Mr\.Mrs\.|MonthMonth|DayDay|YearYear|Max\. file size|Accepted file types|Drop files here|Supported Credit Cards)/;
+
+let formWords: Map<string, Set<string>> | null = null;
+function formLabels(pagePath: string) {
+  if (!formWords) {
+    formWords = new Map();
+    let cur: Set<string> | null = null;
+    for (const line of fs.readFileSync(path.join(ROOT, 'forms.md'), 'utf8').split('\n')) {
+      const head = line.match(/^## .* — `([^`]+)`/);
+      if (head) {
+        cur = formWords.get(head[1]) ?? new Set();
+        formWords.set(head[1], cur);
+        continue;
+      }
+      if (!cur || !line.startsWith('- ')) continue;
+      const item = line.slice(2);
+      const text = item.match(/^_\(text\)_ (.*)/);
+      if (text) { cur.add(norm(text[1])); continue; }
+      const field = item.match(/^\*\*(.*?)\*?\*\* \((\w+)\)(?: — options: (.*))?/);
+      if (field) {
+        cur.add(norm(field[1].replace(/\*+$/, '')));
+        field[3]?.split('; ').forEach((o) => cur!.add(norm(o)));
+      }
+    }
+  }
+  return formWords.get(pagePath) ?? new Set<string>();
+}
+function norm(l: string) {
+  return l.replace(/\(Required\)/g, '').replace(/[#*]/g, '').trim();
+}
+
+export function stripFormWidgets(pagePath: string, md: string) {
+  const labels = formLabels(pagePath);
+  if (!labels.size) return md;
+  // The plugin's own setup tip was left on one form; it was never meant to be public.
+  md = md.replace(/### Next Steps: Sync an Email Add-On\n\n[^\n]*Delete this tip before you publish the form\.\n*/, '');
+  const lines = md.split('\n');
+  const kind = lines.map((l): boolean | null => {
+    const n = norm(l);
+    if (!n) return null;
+    if (WIDGET_WORDS.has(n) || labels.has(n) || WIDGET_START.test(n) || l.includes('(Required)')) return true;
+    // A long label the page wrapped onto two lines.
+    return n.length >= 20 && [...labels].some((label) => label.length > n.length && label.includes(n));
+  });
+  const out: string[] = [];
+  for (let i = 0; i < lines.length; ) {
+    if (!kind[i]) { out.push(lines[i]); i++; continue; }
+    // A run of widget lines, allowing blank lines and a few short stray lines (option text
+    // the inventory did not list). Prose (a long line or a heading) ends the run.
+    let last = i, gap = 0, count = 0;
+    for (let j = i; j < lines.length; j++) {
+      if (kind[j] === null) continue;
+      if (kind[j]) { last = j; gap = 0; count++; continue; }
+      if (++gap > 6 || lines[j].length > 60 || /^#|^- |^\d+\./.test(lines[j])) break;
+    }
+    // One or two matching lines inside prose (a heading that shares a field's words) are not a form.
+    if (count < 3) { out.push(lines[i]); i++; continue; }
+    out.push('', FORM_SLOT, '');
+    i = last + 1;
+  }
+  return out.join('\n');
+}
+
 export function renderLegacy(p: LegacyPage) {
-  let md = cleanLegacyMarkdown(p.markdown || '');
+  let md = cleanLegacyMarkdown(stripFormWidgets(p.path, correctLegacyMarkdown(p.path, p.markdown || '')));
   // The page's own H1/H2 title is shown in the header, not repeated in the body.
   md = md.replace(/^#{1,2} [^\n]*\n+/, (h) => (h.replace(/^#+\s*/, '').trim() === (p.h1 || p.title).trim() ? '' : h));
   const html = (marked.parse(md, { async: false }) as string)
     .replace(/<a href="(https?:[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"')
     .replace(/<img /g, '<img loading="lazy" ');
-  return html.replace(/href="(\/[^"#?]*?)\/?(["#?])/g, (m, path, end) =>
+  // One button per form on the page (the Congress opportunities page holds two forms);
+  // a single form's text can be split by prose, so extra slots are dropped.
+  const forms = MULTI_FORM[p.path] ?? (FORM_FOR_PATH[p.path] ? [{ href: FORM_FOR_PATH[p.path], label: 'Open the form' }] : []);
+  let n = 0;
+  return html
+    .replace(new RegExp(`<p>${FORM_SLOT}</p>`, 'g'), () => {
+      const f = forms[n++];
+      return f ? `<p class="legacy-form-cta"><a href="${f.href}" class="${buttonClass('primary')} no-underline">${f.label}</a></p>` : '';
+    })
+    .replace(/href="(\/[^"#?]*?)\/?(["#?])/g, (m, path, end) =>
     LINK_FIXES[path] ? `href="${LINK_FIXES[path]}${end === '"' ? '"' : end}` : m);
 }
 

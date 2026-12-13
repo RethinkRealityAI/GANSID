@@ -13,6 +13,7 @@
  * docs/content-contracts.md); the page copy around it is a `formPages` entry.
  */
 import type { ApplicationForm, FormField } from '@/lib/cms/types';
+import { congressFormPages } from './forms-congress';
 
 const DISORDERS = ['Sickle cell disease', 'Thalassemia', 'Hemophilia', 'Aplastic anemia', 'Fanconi anemia', 'Pyruvate kinase deficiency'];
 const REGIONS = [
@@ -58,6 +59,7 @@ export type FormPage = {
 };
 
 export const formPages: FormPage[] = [
+  // (the Congress and event forms are appended below, from forms-congress.ts)
   {
     slug: 'membership',
     name: 'Primary membership',
@@ -572,5 +574,7 @@ export const formPages: FormPage[] = [
     },
   },
 ];
+
+formPages.push(...congressFormPages);
 
 export const getFormPage = (slug: string) => formPages.find((f) => f.slug === slug);

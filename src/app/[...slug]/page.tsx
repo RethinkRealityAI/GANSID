@@ -42,7 +42,7 @@ export default async function LegacyRoute({ params }: { params: Promise<{ slug: 
           ))}
         </nav>
         <h1 id="legacy-h" className="display-md mt-6 max-w-4xl">{p.h1 || p.title}</h1>
-        {form && (
+        {form && !html.includes('legacy-form-cta') && (
           <p className="mt-6">
             <a href={form} className={buttonClass('primary')}>Open the form</a>
           </p>
